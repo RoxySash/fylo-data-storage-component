@@ -1,0 +1,140 @@
+/* ------------------- */
+/* Custom properties   */
+/* ------------------- */
+
+:root {
+    --neutral-blue-200: hsl(243, 100%, 93%);
+    --neutral-grayish-blue: hsl(229, 7%, 55%);
+    --neutral-blue-850: hsl(228, 56%, 26%);
+    --neutral-blue-950: hsl(229, 57%, 11%);
+
+    --gradient-pink: hsl(6, 100%, 80%) to hsl(335, 100%, 65%);
+
+}
+
+.raleway {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+ 
+  font-style: normal;
+}
+
+/* ------------------- */
+/* Reset               */
+/* ------------------- */
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+body {
+  /* 3. Add accessible line-height */
+  line-height: 1.5;
+  /* 4. Improve centering within parent */
+  min-height: 100vh;
+background-image: url(./images/bg-mobile.png);
+background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-size: 14px;
+}
+
+/* 5. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 6. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 7. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+
+/* remove animations for people who've turned them off */
+@media (prefers-reduced-motion: reduce) {  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* -------------------- */
+/* Utility Class	*/
+
+/* -------------------- */
+
+.flex {
+	display: flex;
+	gap: var(--gap, 1rem);
+}
+
+.grid {
+	display: grid;
+	gap: var(--gap, 1rem)
+}
+
+.container {
+	display: flex;
+	padding-inline: 2em;
+	max-width: 80rem;
+	margin-inline: auto;
+
+	
+	}
+/* screen readers visually hide content for sighted users */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap; /* added line */
+  border: 0;
+}
+
+/* colors add to the class instead of doing it in css file  */
+
+.bg-dark { background-color: hsl(var(--clr-dark) );}
+/*
+.large-button {
+    display: grid;
+    place-items: center;
+    padding: 0 2em;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    text-decoration: none;
+}
+*/
+.fylo-container {
+    border: 2px solid blue;
+    
+}
+.fylo-container--one {
+    border: 2px solid white;
+    width: 200px;
+    height: 300px
+}
+
+.fylo-container--two {
+    border: 2px solid red;
+     width: 200px;
+    height: 300px
+}
