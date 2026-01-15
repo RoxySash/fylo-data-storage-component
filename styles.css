@@ -3,19 +3,18 @@
 /* ------------------- */
 
 :root {
-    --neutral-blue-200: hsl(243, 100%, 93%);
-    --neutral-grayish-blue: hsl(229, 7%, 55%);
-    --neutral-blue-850: hsl(228, 56%, 26%);
-    --neutral-blue-950: hsl(229, 57%, 11%);
+  --neutral-blue-200: hsl(243, 100%, 93%);
+  --neutral-grayish-blue: hsl(229, 7%, 55%);
+  --neutral-blue-850: hsl(228, 56%, 26%);
+  --neutral-blue-950: hsl(229, 57%, 11%);
 
-    --gradient-pink: hsl(6, 100%, 80%) to hsl(335, 100%, 65%);
-
+  --gradient-pink: hsl(6, 100%, 80%) to hsl(335, 100%, 65%);
 }
 
 .raleway {
   font-family: "Raleway", sans-serif;
   font-optical-sizing: auto;
- 
+  color: white;
   font-style: normal;
 }
 
@@ -24,7 +23,9 @@
 /* ------------------- */
 
 /* 1. Use a more-intuitive box-sizing model */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -38,32 +39,52 @@ body {
   line-height: 1.5;
   /* 4. Improve centering within parent */
   min-height: 100vh;
-background-image: url(./images/bg-mobile.png);
-background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;
-    font-size: 14px;
+  background-image: url(./images/bg-mobile.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
 }
 
 /* 5. Improve media defaults */
-img, picture, video, canvas, svg {
+img,
+picture,
+video,
+canvas,
+svg {
   display: block;
   max-width: 100%;
 }
 
 /* 6. Inherit fonts for form controls */
-input, button, textarea, select {
+input,
+button,
+textarea,
+select {
   font: inherit;
 }
 
 /* 7. Avoid text overflows */
-p, h1, h2, h3, h4, h5, h6 {
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   overflow-wrap: break-word;
+  padding-bottom: 15px;
+  color: white;
+  
 }
 
-
 /* remove animations for people who've turned them off */
-@media (prefers-reduced-motion: reduce) {  
+@media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
@@ -80,23 +101,21 @@ p, h1, h2, h3, h4, h5, h6 {
 /* -------------------- */
 
 .flex {
-	display: flex;
-	gap: var(--gap, 1rem);
+  display: flex;
+  gap: var(--gap, 1rem);
 }
 
 .grid {
-	display: grid;
-	gap: var(--gap, 1rem)
+  display: grid;
+  gap: var(--gap, 1rem);
 }
 
 .container {
-	display: flex;
-	padding-inline: 2em;
-	max-width: 80rem;
-	margin-inline: auto;
-
-	
-	}
+  display: flex;
+  padding-inline: 2em;
+  max-width: 80rem;
+  margin-inline: auto;
+}
 /* screen readers visually hide content for sighted users */
 .sr-only {
   position: absolute;
@@ -112,7 +131,9 @@ p, h1, h2, h3, h4, h5, h6 {
 
 /* colors add to the class instead of doing it in css file  */
 
-.bg-dark { background-color: hsl(var(--clr-dark) );}
+.bg-dark {
+  background-color: hsl(var(--clr-dark));
+}
 /*
 .large-button {
     display: grid;
@@ -124,17 +145,134 @@ p, h1, h2, h3, h4, h5, h6 {
 }
 */
 .fylo-container {
-    border: 2px solid blue;
-    
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+   
 }
 .fylo-container--one {
-    border: 2px solid white;
-    width: 200px;
-    height: 300px
+  width: 280px;
+  height: 150px;
+  background-color: var(--neutral-blue-850);
+ 
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-left: 10px;
+ 
+
 }
 
 .fylo-container--two {
-    border: 2px solid red;
-     width: 200px;
-    height: 300px
+  width: 280px;
+  height: 150px;
+  background-color: var(--neutral-blue-850);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 20px;
+  
 }
+
+.fylo-container--three {
+  width: 150px;
+  height: 60px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: fixed;
+  top: 500px;
+  z-index: 1000;
+  
+}
+
+.gig-remain {
+  color: var(--neutral-blue-950);
+  font-weight: bold;
+  font-size: 1.9rem;
+  text-align: center;
+  padding-bottom: 0;
+  
+}
+
+.grey {
+  color: var(--neutral-grayish-blue);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.blue-bg {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  background-color: var(--neutral-blue-950);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.outer-bar {
+  width: 80%;
+
+  height: 20px;
+  background-color: var(--neutral-blue-950);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  align-items: center;
+}
+
+.inner-bar {
+  width: 200px;
+
+  height: 14px;
+  background-image: linear-gradient(to right,
+    hsl(6, 100%, 80%),
+    hsl(335, 100%, 65%)
+  ); 
+  border-radius: 10px;
+  margin-left: 5px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  align-items: center;
+}
+
+.inner-bar--circle {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: var(--neutral-blue-200);
+}
+.size-remaining {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 250px;
+  font-size: 0.8rem;
+}
+
